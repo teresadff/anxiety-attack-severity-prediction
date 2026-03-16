@@ -45,7 +45,6 @@ Among the tested models, the Random Forest achieved the best balance between pre
 
 - `notebook.ipynb` – full analysis and model development
 - `feature_engineering.py` – preprocessing and feature transformation
-- `model.pkl` – trained Random Forest model
 - `requirements.txt` – Python dependencies
 
 ## Tools & Technologies
